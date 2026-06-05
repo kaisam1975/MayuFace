@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+deepface
+tf-keras
+pandas
+pillow
+pydantic
+numpy

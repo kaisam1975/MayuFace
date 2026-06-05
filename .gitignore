@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+*.log
+server_err.log
+server_out.log
+
+# Local settings
+.claude/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Data
+# Ignore all images as they are likely personal data
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.JPG
+*.JPEG
+*.PNG
+*.WEBP
+*.BMP
+
+# Exceptions for static images if any (none currently identified as essential)
+# !static/images/essential.png
+
+# Environment
+.env
+venv/
+ENV/
